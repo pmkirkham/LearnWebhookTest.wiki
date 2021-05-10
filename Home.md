@@ -2,4 +2,8 @@ Welcome to the LearnWebhookTest wiki!
 
 So much fun!
 
-Hook!
+Hooks!
+
+Secrets!
+
+We might be pirates!
